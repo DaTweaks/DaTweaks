@@ -20,6 +20,7 @@ Outside of coding, I'm a **board secretary with Försvarsutbildarna**.
 
 - **S-DART** — C# desktop application — **CURRENT · PRIVATE**. This project will remain private.
 - **UnnamedTextBasedGame** — C++ console game — **ON HOLD**.
+- BareMetal Engine — A CPU-based 3D rendering engine written in x86-64 Assembly (MASM) with a C# frontend. — **IN DEVELOPMENT**.
 
 ## 🎮 Projects
 
@@ -35,6 +36,9 @@ Outside of coding, I'm a **board secretary with Försvarsutbildarna**.
 - **Java** — Proficient
 - **C++** — Confident
 - **SQL** — Beginner
+- **x86-64 Assembly** — Learning
+- **AVR Assembly** — Learning
+- **C** — Learning
 
 ## 🌍 Spoken Languages
 
@@ -59,6 +63,7 @@ Unity · .NET · Azure
 - **Visual Studio** — C# development
 - **DataGrip** — Database tools
 - **SQL Server Management Studio (SSMS)** — SQL Server tools
+- **OpenAI Codex** — AI-assisted development
 
 ## 📫 Find Me
 
