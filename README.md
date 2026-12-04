@@ -60,7 +60,8 @@ Unity · .NET · Azure
 
 - **Rider** — C# development
 - **IntelliJ IDEA** — Java development
-- **Visual Studio** — C# development
+- **Visual Studio** — C#, C++, MASM development
+- **Microschip Studio** - C, AVR Assembly Development
 - **DataGrip** — Database tools
 - **SQL Server Management Studio (SSMS)** — SQL Server tools
 - **OpenAI Codex** — AI-assisted development
