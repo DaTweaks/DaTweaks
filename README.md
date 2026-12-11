@@ -34,7 +34,7 @@ Outside of coding, I'm a **board secretary with Försvarsutbildarna**.
 - **C#** — Proficient
 - **Java** — Proficient
 - **C++** — Confident
-- **Python** - Proficient
+- **Python** - Confident
 - **SQL** — Beginner
 - **x86-64 Assembly** — Learning
 - **AVR Assembly** — Learning
