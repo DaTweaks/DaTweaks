@@ -27,7 +27,6 @@ Outside of coding, I'm a **board secretary with Försvarsutbildarna**.
 - **[AudioData](https://github.com/DaTweaks/AudioData)** — C#/.NET experiments with encoding text as audio and decoding it again, including FSK, error-correcting codes, noise testing and spectrograms.
 - **[Mafia-Simulator](https://github.com/DaTweaks/Mafia-Simulator)** — A C#/.NET console game built to practise classes, game logic and loading data from files.
 - **[Punchman](https://github.com/olchyk98/punchman/releases/tag/1.0)** — C# game — **RELEASED**.
-- **[ParentalPWNER](https://github.com/DaTweaks/ParentalPWNER)** — A C#/.NET console project involving connectivity checks and changes to network identifiers.
 - **[ArduinoProjects](https://github.com/DaTweaks/ArduinoProjects)** — Small C++ projects for experimenting with Arduino and electronics.
 
 ## 💻 Programming Languages
